@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сканворд: Компьютер и файлы</title>
+    <link rel="stylesheet" href="crossword.css">
+</head>
+<body>
+    <div class="crossword-container">
+        <h1>Сканворд: Компьютер и файлы</h1>
+        <p class="subtitle">Впиши слова по горизонтали, чтобы узнать главное слово по вертикали!</p>
+        
+        <div class="game-area">
+            <!-- Сетка кроссворда -->
+            <div class="grid-container" id="crossword-grid">
+                <!-- Клетки генерируются в JS -->
+            </div>
+
+            <!-- Вопросы -->
+            <div class="clues-container">
+                <h3>Вопросы:</h3>
+                <ul id="clues-list"></ul>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="check-btn" onclick="checkCrossword()">Проверить</button>
+            <button id="reset-btn" onclick="resetCrossword()">Сбросить</button>
+        </div>
+        
+        <div id="message" class="message hidden"></div>
+        
+        <!-- Блок для главного слова -->
+        <div class="final-word-box hidden" id="final-word-box">
+            <h2>Главное слово:</h2>
+            <div id="final-word-display"></div>
+        </div>
+    </div>
+
+    <script src="crossword.js"></script>
+</body>
+</html>
